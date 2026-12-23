@@ -1,1 +1,1 @@
-# scary-stories
+# scary-shorts 
